@@ -16,3 +16,5 @@ cat out/entry.txt
 ```
 
 Uses only the Python standard library. No dependencies, no network, no randomness.
+
+When executed, the script checks the `MAKEFUN_OUTPUT_DIR` environment variable (falling back to `/output`), creates that folder if it is missing, and writes the single excuse line into `entry.txt` inside it. Because the text is hard-coded and nothing is fetched or randomized, every run produces exactly the same file.
